@@ -1,4 +1,4 @@
-Welcome to the APIproject wiki!
+# **Welcome to the APIproject wiki!**
 
 **Was there something that you really struggled with and had to come up with a creative solution for?**
  - One thing during the project that I really struggled with was understanding how the project needed to be set up and how each table interacted with each other. A creative solution I came up with was instead of using the seeder data to test, I would create a new user and make new endpoints. This would verify everything was written correctly and not written to make the seeder data work.
